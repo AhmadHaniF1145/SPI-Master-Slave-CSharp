@@ -1,0 +1,7 @@
+# Backup and temp files
+*.pdsbak
+*.log
+*.HEX
+.vscode/
+bin/
+obj/
