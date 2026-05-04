@@ -1,4 +1,5 @@
-# Backup and temp files
+Software-CSharp/runtimes/
+Software-CSharp/*.exe
 *.pdsbak
 *.log
 *.HEX
